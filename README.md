@@ -7,6 +7,8 @@ An independent analysis of the Africa Cup of Nations, connecting competitive res
 
 [Portfolio](https://ibrahimbolaji.framer.website/) · [GitHub profile](https://github.com/bj985) · [World Cup project](https://github.com/bj985/fifa-world-cup-historical-analysis) · [Report guide](docs/report-guide.md)
 
+> **Latest work — [Match Analysis 001: Nigeria vs Guinea-Bissau](match-analysis-001/README.md)** · Independent Once Sport video analysis, clip tagging and coaching recommendations. This is a separate match-level case study, not part of the historical tournament dataset.
+
 ## Why this project
 
 Tournament success is not the same as participation, and total attendance is not the same as stadium utilisation. This project brings those distinctions into a dashboard and written reporting workflow so that the questions behind the visuals remain visible.
